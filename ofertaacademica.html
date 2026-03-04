@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Instalaciones | COBAY Santa Rosa</title>
+<link rel="stylesheet" href="css/estilo.css">
+<link rel="icon" href="img/imagen.ico">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">COBAY SANTA ROSA</div>
+
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="hamburguesa">&#9776;</label>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="instalaciones.html">Instalaciones</a></li>
+            <li><a href="ofertaacademica.html">Oferta Académica</a></li>
+            <li><a href="actividadesextracurriculares.html">Actividades <br> Extracurriculares</a></li>
+            <li><a href="revistadigital.html">Revista Digital</a></li>
+            <li><a href="conocenos.html">Conócenos</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="educacion" class="educacion-section">
+  <div class="educacion-wrapper">
+
+  
+    <div class="carreras-list">
+      <article class="carrera-card reveal">
+        <div class="icono">💻</div>
+        <div class="contenido">
+          <h3>Tecnologías de la Información</h3>
+          <p>Aprende desarrollo web, programación y administración de sistemas informáticos.</p>
+          <span>Duración: 4 semestres</span>
+        </div>
+      </article>
+
+      <article class="carrera-card reveal">
+        <div class="icono">🏥</div>
+        <div class="contenido">
+          <h3>Higiene y Salud Comunitaria</h3>
+          <p>Formación en primeros auxilios y cuidado de la salud en comunidades.</p>
+          <span>Duración: 4 semestres</span>
+        </div>
+      </article>
+
+      <article class="carrera-card reveal">
+        <div class="icono">📊</div>
+        <div class="contenido">
+          <h3>Administración</h3>
+          <p>Gestión empresarial, contabilidad y herramientas de administración.</p>
+          <span>Duración: 4 semestres</span>
+        </div>
+      </article>
+
+      <article class="carrera-card reveal">
+  <div class="icono">📖</div>
+  <div class="contenido">
+    <h3>Docencia / Educación</h3>
+    <p>Formación para intervenir y apoyar la educación obligatoria, con técnicas pedagógicas y enfoque en aprendizaje activo.</p>
+    <span>Duración: 4 semestres</span>
+  </div>
+</article>
+
+      <article class="carrera-card reveal">
+        <div class="icono">🔬</div>
+        <div class="contenido">
+          <h3>Físico-Matemático</h3>
+          <p>Explora leyes de la materia, matemáticas aplicadas y resolución de problemas.</p>
+          <span>Duración: 2 semestres</span>
+        </div>
+      </article>
+
+      <article class="carrera-card reveal">
+        <div class="icono">📚</div>
+        <div class="contenido">
+          <h3>Humanidades y Ciencias Sociales</h3>
+          <p>Estudio del ser humano, historia, cultura y pensamiento crítico.</p>
+          <span>Duración: 2 semestres</span>
+        </div>
+      </article>
+
+      <article class="carrera-card reveal">
+        <div class="icono">🧪</div>
+        <div class="contenido">
+          <h3>Químico-Biólogo</h3>
+          <p>Investiga procesos químicos y biológicos con enfoque en salud y ciencia.</p>
+          <span>Duración: 2 semestres</span>
+        </div>
+      </article>
+
+      <article class="carrera-card reveal">
+        <div class="icono">💰</div>
+        <div class="contenido">
+          <h3>Economía y Administración</h3>
+          <p>Comprende mercados, finanzas y toma de decisiones empresariales.</p>
+          <span>Duración: 2 semestres</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<footer>
+    <p>Proyecto académico - COBAY Santa Rosa</p>
+    <p>Creadores: Alumnos del COBAY</p>
+    <p>MTRO: David Fernando Chi Haas</p>
+</footer>
+
+
+
+<script>
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+  }, { threshold: 0.1 });
+  reveals.forEach(el => observer.observe(el));
+</script>
+
+
+</body>
+</html>
